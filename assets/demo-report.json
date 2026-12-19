@@ -1,0 +1,485 @@
+{
+  "schema_version": 1,
+  "status": "fail",
+  "counts": {
+    "pass": 4,
+    "fail": 3,
+    "error": 0
+  },
+  "boxes": [
+    {
+      "id": "english",
+      "status": "pass",
+      "reason": "fits",
+      "text": "Welcome back",
+      "font": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+      "family": "DejaVu Sans",
+      "face": 0,
+      "selected_font_index": 0,
+      "size": 38,
+      "requested_max_size": 38,
+      "width": 360,
+      "height": 88,
+      "padding": 12,
+      "gap": 0,
+      "direction": "auto",
+      "language": null,
+      "wrap": "none",
+      "max_lines": 1,
+      "overflow_x": 0,
+      "overflow_y": 0,
+      "overflow_lines": 0,
+      "layout": {
+        "lines": [
+          {
+            "text": "Welcome back",
+            "left": 0,
+            "right": 277,
+            "baseline": 36,
+            "ink_top": 7,
+            "ink_bottom": 36,
+            "width": 277
+          }
+        ],
+        "width": 277,
+        "height": 45,
+        "line_step": 45,
+        "line_count": 1
+      },
+      "coverage": [
+        {
+          "font": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+          "family": "DejaVu Sans",
+          "face": 0,
+          "status": "pass",
+          "unique_codepoints": 10,
+          "covered": 10,
+          "missing": [],
+          "ignored_controls": [],
+          "note": "Cmap coverage only; it does not certify shaping, emoji sequences, variation selectors, or a target application's fallback."
+        }
+      ]
+    },
+    {
+      "id": "german-before",
+      "status": "fail",
+      "reason": "box_overflow",
+      "text": "Kontoeinstellungen verwalten",
+      "font": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+      "family": "DejaVu Sans",
+      "face": 0,
+      "selected_font_index": 0,
+      "size": 38,
+      "requested_max_size": 38,
+      "width": 360,
+      "height": 88,
+      "padding": 12,
+      "gap": 0,
+      "direction": "auto",
+      "language": null,
+      "wrap": "none",
+      "max_lines": 1,
+      "overflow_x": 231,
+      "overflow_y": 0,
+      "overflow_lines": 0,
+      "layout": {
+        "lines": [
+          {
+            "text": "Kontoeinstellungen verwalten",
+            "left": 0,
+            "right": 567,
+            "baseline": 36,
+            "ink_top": 7,
+            "ink_bottom": 44,
+            "width": 567
+          }
+        ],
+        "width": 567,
+        "height": 45,
+        "line_step": 45,
+        "line_count": 1
+      },
+      "coverage": [
+        {
+          "font": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+          "family": "DejaVu Sans",
+          "face": 0,
+          "status": "pass",
+          "unique_codepoints": 15,
+          "covered": 15,
+          "missing": [],
+          "ignored_controls": [],
+          "note": "Cmap coverage only; it does not certify shaping, emoji sequences, variation selectors, or a target application's fallback."
+        }
+      ]
+    },
+    {
+      "id": "german-after",
+      "status": "pass",
+      "reason": "fits",
+      "text": "Kontoeinstellungen verwalten",
+      "font": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+      "family": "DejaVu Sans",
+      "face": 0,
+      "selected_font_index": 0,
+      "size": 22,
+      "requested_max_size": 38,
+      "width": 360,
+      "height": 88,
+      "padding": 12,
+      "gap": 0,
+      "direction": "auto",
+      "language": null,
+      "wrap": "none",
+      "max_lines": 1,
+      "overflow_x": 0,
+      "overflow_y": 0,
+      "overflow_lines": 0,
+      "layout": {
+        "lines": [
+          {
+            "text": "Kontoeinstellungen verwalten",
+            "left": 0,
+            "right": 328,
+            "baseline": 21,
+            "ink_top": 4,
+            "ink_bottom": 26,
+            "width": 328
+          }
+        ],
+        "width": 328,
+        "height": 27,
+        "line_step": 27,
+        "line_count": 1
+      },
+      "coverage": [
+        {
+          "font": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+          "family": "DejaVu Sans",
+          "face": 0,
+          "status": "pass",
+          "unique_codepoints": 15,
+          "covered": 15,
+          "missing": [],
+          "ignored_controls": [],
+          "note": "Cmap coverage only; it does not certify shaping, emoji sequences, variation selectors, or a target application's fallback."
+        }
+      ]
+    },
+    {
+      "id": "telugu-before",
+      "status": "fail",
+      "reason": "missing_glyphs",
+      "coverage": [
+        {
+          "font": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+          "family": "DejaVu Sans",
+          "face": 0,
+          "status": "fail",
+          "unique_codepoints": 13,
+          "covered": 1,
+          "missing": [
+            {
+              "char": "ం",
+              "codepoint": "U+0C02",
+              "name": "TELUGU SIGN ANUSVARA"
+            },
+            {
+              "char": "క",
+              "codepoint": "U+0C15",
+              "name": "TELUGU LETTER KA"
+            },
+            {
+              "char": "ఖ",
+              "codepoint": "U+0C16",
+              "name": "TELUGU LETTER KHA"
+            },
+            {
+              "char": "గ",
+              "codepoint": "U+0C17",
+              "name": "TELUGU LETTER GA"
+            },
+            {
+              "char": "త",
+              "codepoint": "U+0C24",
+              "name": "TELUGU LETTER TA"
+            },
+            {
+              "char": "మ",
+              "codepoint": "U+0C2E",
+              "name": "TELUGU LETTER MA"
+            },
+            {
+              "char": "వ",
+              "codepoint": "U+0C35",
+              "name": "TELUGU LETTER VA"
+            },
+            {
+              "char": "స",
+              "codepoint": "U+0C38",
+              "name": "TELUGU LETTER SA"
+            },
+            {
+              "char": "ా",
+              "codepoint": "U+0C3E",
+              "name": "TELUGU VOWEL SIGN AA"
+            },
+            {
+              "char": "ీ",
+              "codepoint": "U+0C40",
+              "name": "TELUGU VOWEL SIGN II"
+            },
+            {
+              "char": "ు",
+              "codepoint": "U+0C41",
+              "name": "TELUGU VOWEL SIGN U"
+            },
+            {
+              "char": "్",
+              "codepoint": "U+0C4D",
+              "name": "TELUGU SIGN VIRAMA"
+            }
+          ],
+          "ignored_controls": [],
+          "note": "Cmap coverage only; it does not certify shaping, emoji sequences, variation selectors, or a target application's fallback."
+        }
+      ],
+      "width": 360,
+      "height": 88,
+      "padding": 12,
+      "text": "మీ ఖాతాకు స్వాగతం"
+    },
+    {
+      "id": "telugu-after",
+      "status": "pass",
+      "reason": "fits",
+      "text": "మీ ఖాతాకు స్వాగతం",
+      "font": "/usr/share/fonts/truetype/noto/NotoSansTelugu-Regular.ttf",
+      "family": "Noto Sans Telugu",
+      "face": 0,
+      "selected_font_index": 1,
+      "size": 38,
+      "requested_max_size": 38,
+      "width": 360,
+      "height": 88,
+      "padding": 12,
+      "gap": 0,
+      "direction": "auto",
+      "language": "te",
+      "wrap": "none",
+      "max_lines": 1,
+      "overflow_x": 0,
+      "overflow_y": 0,
+      "overflow_lines": 0,
+      "layout": {
+        "lines": [
+          {
+            "text": "మీ ఖాతాకు స్వాగతం",
+            "left": 0,
+            "right": 305,
+            "baseline": 34,
+            "ink_top": 1,
+            "ink_bottom": 47,
+            "width": 305
+          }
+        ],
+        "width": 305,
+        "height": 53,
+        "line_step": 53,
+        "line_count": 1
+      },
+      "coverage": [
+        {
+          "font": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+          "family": "DejaVu Sans",
+          "face": 0,
+          "status": "fail",
+          "unique_codepoints": 13,
+          "covered": 1,
+          "missing": [
+            {
+              "char": "ం",
+              "codepoint": "U+0C02",
+              "name": "TELUGU SIGN ANUSVARA"
+            },
+            {
+              "char": "క",
+              "codepoint": "U+0C15",
+              "name": "TELUGU LETTER KA"
+            },
+            {
+              "char": "ఖ",
+              "codepoint": "U+0C16",
+              "name": "TELUGU LETTER KHA"
+            },
+            {
+              "char": "గ",
+              "codepoint": "U+0C17",
+              "name": "TELUGU LETTER GA"
+            },
+            {
+              "char": "త",
+              "codepoint": "U+0C24",
+              "name": "TELUGU LETTER TA"
+            },
+            {
+              "char": "మ",
+              "codepoint": "U+0C2E",
+              "name": "TELUGU LETTER MA"
+            },
+            {
+              "char": "వ",
+              "codepoint": "U+0C35",
+              "name": "TELUGU LETTER VA"
+            },
+            {
+              "char": "స",
+              "codepoint": "U+0C38",
+              "name": "TELUGU LETTER SA"
+            },
+            {
+              "char": "ా",
+              "codepoint": "U+0C3E",
+              "name": "TELUGU VOWEL SIGN AA"
+            },
+            {
+              "char": "ీ",
+              "codepoint": "U+0C40",
+              "name": "TELUGU VOWEL SIGN II"
+            },
+            {
+              "char": "ు",
+              "codepoint": "U+0C41",
+              "name": "TELUGU VOWEL SIGN U"
+            },
+            {
+              "char": "్",
+              "codepoint": "U+0C4D",
+              "name": "TELUGU SIGN VIRAMA"
+            }
+          ],
+          "ignored_controls": [],
+          "note": "Cmap coverage only; it does not certify shaping, emoji sequences, variation selectors, or a target application's fallback."
+        },
+        {
+          "font": "/usr/share/fonts/truetype/noto/NotoSansTelugu-Regular.ttf",
+          "family": "Noto Sans Telugu",
+          "face": 0,
+          "status": "pass",
+          "unique_codepoints": 13,
+          "covered": 13,
+          "missing": [],
+          "ignored_controls": [],
+          "note": "Cmap coverage only; it does not certify shaping, emoji sequences, variation selectors, or a target application's fallback."
+        }
+      ]
+    },
+    {
+      "id": "arabic",
+      "status": "pass",
+      "reason": "fits",
+      "text": "مرحبًا بعودتك",
+      "font": "/usr/share/fonts/truetype/noto/NotoSansArabic-Regular.ttf",
+      "family": "Noto Sans Arabic",
+      "face": 0,
+      "selected_font_index": 0,
+      "size": 29,
+      "requested_max_size": 38,
+      "width": 360,
+      "height": 88,
+      "padding": 12,
+      "gap": 0,
+      "direction": "rtl",
+      "language": "ar",
+      "wrap": "none",
+      "max_lines": 1,
+      "overflow_x": 0,
+      "overflow_y": 0,
+      "overflow_lines": 0,
+      "layout": {
+        "lines": [
+          {
+            "text": "مرحبًا بعودتك",
+            "left": 0,
+            "right": 155,
+            "baseline": 40,
+            "ink_top": 19,
+            "ink_bottom": 47,
+            "width": 155
+          }
+        ],
+        "width": 155,
+        "height": 62,
+        "line_step": 62,
+        "line_count": 1
+      },
+      "coverage": [
+        {
+          "font": "/usr/share/fonts/truetype/noto/NotoSansArabic-Regular.ttf",
+          "family": "Noto Sans Arabic",
+          "face": 0,
+          "status": "pass",
+          "unique_codepoints": 12,
+          "covered": 12,
+          "missing": [],
+          "ignored_controls": [],
+          "note": "Cmap coverage only; it does not certify shaping, emoji sequences, variation selectors, or a target application's fallback."
+        }
+      ]
+    },
+    {
+      "id": "impossible",
+      "status": "fail",
+      "reason": "box_overflow",
+      "text": "Account settings and personal preferences",
+      "font": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+      "family": "DejaVu Sans",
+      "face": 0,
+      "selected_font_index": 0,
+      "size": 24,
+      "requested_max_size": 32,
+      "width": 180,
+      "height": 56,
+      "padding": 10,
+      "gap": 0,
+      "direction": "auto",
+      "language": null,
+      "wrap": "none",
+      "max_lines": 1,
+      "overflow_x": 355,
+      "overflow_y": 0,
+      "overflow_lines": 0,
+      "layout": {
+        "lines": [
+          {
+            "text": "Account settings and personal preferences",
+            "left": 0,
+            "right": 515,
+            "baseline": 23,
+            "ink_top": 5,
+            "ink_bottom": 28,
+            "width": 515
+          }
+        ],
+        "width": 515,
+        "height": 29,
+        "line_step": 29,
+        "line_count": 1
+      },
+      "coverage": [
+        {
+          "font": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+          "family": "DejaVu Sans",
+          "face": 0,
+          "status": "pass",
+          "unique_codepoints": 17,
+          "covered": 17,
+          "missing": [],
+          "ignored_controls": [],
+          "note": "Cmap coverage only; it does not certify shaping, emoji sequences, variation selectors, or a target application's fallback."
+        }
+      ]
+    }
+  ],
+  "note": "Measured with local Pillow/RAQM; final application rendering still needs visual verification."
+}

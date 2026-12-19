@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "boxes": [
+    {
+      "id": "english",
+      "text": "Welcome back",
+      "fonts": [
+        "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
+      ],
+      "width": 360,
+      "height": 88,
+      "padding": 12,
+      "wrap": "none",
+      "max_lines": 1,
+      "max_size": 38,
+      "min_size": 20
+    },
+    {
+      "id": "german-before",
+      "text": "Kontoeinstellungen verwalten",
+      "fonts": [
+        "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
+      ],
+      "width": 360,
+      "height": 88,
+      "padding": 12,
+      "wrap": "none",
+      "max_lines": 1,
+      "max_size": 38,
+      "min_size": 38
+    },
+    {
+      "id": "german-after",
+      "text": "Kontoeinstellungen verwalten",
+      "fonts": [
+        "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
+      ],
+      "width": 360,
+      "height": 88,
+      "padding": 12,
+      "wrap": "none",
+      "max_lines": 1,
+      "max_size": 38,
+      "min_size": 20
+    },
+    {
+      "id": "telugu-before",
+      "text": "మీ ఖాతాకు స్వాగతం",
+      "fonts": [
+        "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
+      ],
+      "language": "te",
+      "width": 360,
+      "height": 88,
+      "padding": 12,
+      "wrap": "none",
+      "max_lines": 1,
+      "max_size": 38,
+      "min_size": 20
+    },
+    {
+      "id": "telugu-after",
+      "text": "మీ ఖాతాకు స్వాగతం",
+      "fonts": [
+        "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+        "/usr/share/fonts/truetype/noto/NotoSansTelugu-Regular.ttf"
+      ],
+      "language": "te",
+      "width": 360,
+      "height": 88,
+      "padding": 12,
+      "wrap": "none",
+      "max_lines": 1,
+      "max_size": 38,
+      "min_size": 20
+    },
+    {
+      "id": "arabic",
+      "text": "مرحبًا بعودتك",
+      "fonts": [
+        "/usr/share/fonts/truetype/noto/NotoSansArabic-Regular.ttf"
+      ],
+      "language": "ar",
+      "direction": "rtl",
+      "width": 360,
+      "height": 88,
+      "padding": 12,
+      "wrap": "none",
+      "max_lines": 1,
+      "max_size": 38,
+      "min_size": 20
+    },
+    {
+      "id": "impossible",
+      "text": "Account settings and personal preferences",
+      "fonts": [
+        "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
+      ],
+      "width": 180,
+      "height": 56,
+      "padding": 10,
+      "wrap": "none",
+      "min_size": 24,
+      "max_size": 32,
+      "max_lines": 1
+    }
+  ]
+}
