@@ -1,0 +1,35 @@
+test_audit_and_preview (test_core.CoreTests.test_audit_and_preview) ... ok
+test_audit_bad_version (test_core.CoreTests.test_audit_bad_version) ... ok
+test_bad_control (test_core.CoreTests.test_bad_control) ... ok
+test_bad_dimensions (test_core.CoreTests.test_bad_dimensions) ... ok
+test_bad_font (test_core.CoreTests.test_bad_font) ... ok
+test_cli_batch (test_core.CoreTests.test_cli_batch) ... ok
+test_cli_error (test_core.CoreTests.test_cli_error) ... ok
+test_cli_fail (test_core.CoreTests.test_cli_fail) ... ok
+test_cli_pass (test_core.CoreTests.test_cli_pass) ... ok
+test_control_reporting (test_core.CoreTests.test_control_reporting) ... ok
+test_cover_missing (test_core.CoreTests.test_cover_missing) ... ok
+test_cover_pass (test_core.CoreTests.test_cover_pass) ... ok
+test_discover (test_core.CoreTests.test_discover) ... ok
+test_discover_bound (test_core.CoreTests.test_discover_bound) ... ok
+test_duplicate_ids (test_core.CoreTests.test_duplicate_ids) ... ok
+test_fallback (test_core.CoreTests.test_fallback) ... ok
+test_fit_exact_max (test_core.CoreTests.test_fit_exact_max) ... ok
+test_inspect (test_core.CoreTests.test_inspect) ... ok
+test_max_lines (test_core.CoreTests.test_max_lines) ... ok
+test_missing_glyph_fails (test_core.CoreTests.test_missing_glyph_fails) ... ok
+test_overflow (test_core.CoreTests.test_overflow) ... ok
+test_shrink_and_bounds (test_core.CoreTests.test_shrink_and_bounds) ... ok
+test_wrap (test_core.CoreTests.test_wrap) ... ok
+test_live_stdio (test_mcp.MCPIntegration.test_live_stdio) ... /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pydantic_settings/sources/utils.py:47: IncompleteFieldDefinitionWarning: Field 'lifespan' has an incomplete definition: its annotation contains an unresolved forward reference, so settings sources may fail to correctly resolve its value. Call `model_rebuild()` on the model where the field is defined, once all the referenced types are defined.
+  warnings.warn(
+Processing request of type ListToolsRequest
+Processing request of type CallToolRequest
+Processing request of type CallToolRequest
+Processing request of type CallToolRequest
+ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 1.686s
+
+OK
